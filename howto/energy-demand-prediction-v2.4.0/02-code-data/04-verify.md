@@ -24,7 +24,7 @@ python -c "import task_runner; print('OK')"
 OK
 ```
 
-세 줄이 모두 정상 출력되면 4단계 추론 검증을 바로 실행할 수 있는 상태입니다.
+네 줄이 모두 정상 출력되면 4단계 추론 검증을 바로 실행할 수 있는 상태입니다.
 
 ![config.py 환경 변수 출력 확인](../assets/screens/02-04-verify-output_v240.png)
 

@@ -12,7 +12,7 @@
 |-----|------|
 | `kubectl` | Kubernetes 클러스터 조작 |
 | OIDC-Login 플러그인 | Runway kubeconfig의 OIDC 인증 처리 — 없으면 `kubectl` 명령이 `unknown command "oidc-login"` 오류로 실패 |
-| `helm` | Helm 차트 조작 (부록 B의 GUI 차트 빌드) |
+| `helm` | Helm 차트 조작 (부록 A의 GUI 차트 빌드) |
 
 ---
 

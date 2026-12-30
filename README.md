@@ -27,7 +27,7 @@ runway-v2-tutorial/
 
 | 이름 | 주제 | 대상 플랫폼 | 가이드 문서 |
 |------|------|------------|------------|
-| [energy-demand-prediction-v2](tutorials/energy-demand-prediction-v2/) | 열수요 예측 — 72시간 다중 출력. 학습 → 배포 → 대시보드 → 재학습 | **Runway v2.5.0 이상** (최신) | [howto/energy-demand-prediction-v2.4.0/](howto/energy-demand-prediction-v2.4.0/) |
+| [energy-demand-prediction-v2](tutorials/energy-demand-prediction-v2/) | 열수요 예측 — 72시간 다중 출력. 학습 → 배포 → 대시보드 → 재학습 | **Runway v2.5.0 이상** (최신) | [howto/energy-demand-prediction-v2.8.0/](howto/energy-demand-prediction-v2.8.0/)<br>v2.4.0은 [howto/energy-demand-prediction-v2.4.0/](howto/energy-demand-prediction-v2.4.0/) |
 | [energy-demand-prediction](tutorials/energy-demand-prediction/) | 위와 같은 주제의 **이전 판** | Runway v2.2.1 | [howto/energy-demand-prediction-v2.2.1/](howto/energy-demand-prediction-v2.2.1/) |
 | [wind-power-prediction-with-xgboost](tutorials/wind-power-prediction-with-xgboost/) | 풍력 발전량 예측 — **단일 출력**. 학습 → 평가 → 배포 | ⚠️ Runway v2.2.0 이전 | [튜토리얼 내 README](tutorials/wind-power-prediction-with-xgboost/README.md) |
 
