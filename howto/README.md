@@ -14,7 +14,7 @@ v2.4.0에서 시크릿 주입 방식이 바뀌어 이전 코드와 호환되지 
 
 | 문서 폴더 | 기준 버전 | 짝이 되는 예제 코드 |
 |----------|----------|-------------------|
-| [`energy-demand-prediction-v2.4.0/`](energy-demand-prediction-v2.4.0/) | **Runway v2.4.0** (최신) | [`tutorials/energy-demand-prediction-v2/`](../tutorials/energy-demand-prediction-v2/) |
+| [`energy-demand-prediction-v2.4.0/`](energy-demand-prediction-v2.4.0/) | **Runway v2.5.0 이상** (최신) | [`tutorials/energy-demand-prediction-v2/`](../tutorials/energy-demand-prediction-v2/) |
 | [`energy-demand-prediction-v2.2.1/`](energy-demand-prediction-v2.2.1/) | Runway v2.2.1 (이전 판) | [`tutorials/energy-demand-prediction/`](../tutorials/energy-demand-prediction/) |
 
 > 디렉터리 이름의 `-v2` 접미사는 **Runway 버전이 아니라 예제 코드의 두 번째 판**이라는 뜻입니다.
